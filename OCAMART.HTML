@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oca Mart - Jajan Seru!</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff8e1;
+}
+
+header {
+    background: #ff9800;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+.container {
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.price {
+    color: #e91e63;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #4caf50;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Oca Mart 🛒</h1>
+    <p>Jajan Seru, Harga Bersahabat!</p>
+</header>
+
+<div class="container">
+    <h2>Produk Terlaris 🔥</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1585238342028-4cba0f7d5f57" alt="Snack">
+            <h3>Chiki Pedas</h3>
+            <p class="price">Rp 10.000</p>
+            <a href="https://teams.live.com/v2/666akunliy288team@gmail.com" class="btn">Pesan Sekarang</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1599490659213-e2b9527bd087" alt="Snack">
+            <h3>Keripik Kentang</h3>
+            <p class="price">Rp 12.000</p>
+            <a href="https://teams.live.com/v2/666akunliy288team@gmail.com" class="btn">Pesan Sekarang</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1604908177522-4020a4d1f33b" alt="Snack">
+            <h3>Coklat Wafer</h3>
+            <p class="price">Rp 8.000</p>
+            <a href="https://teams.live.com/v2/666akunliy288team@gmail.com" class="btn">Pesan Sekarang</a>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Oca Mart | Tanjong Pagar</p>
+    <p>Hubungi Kami Lewat Teams</p>
+</footer>
+
+</body>
+</html>
